@@ -43,17 +43,6 @@ advisory:
       photo: "images/team/howard-ling.png"
       initials: "HL"
     - name:
-        en: "Mr. Keith CHOI"
-        zh-hk: "蔡浩維律師"
-      title:
-        en: "Solicitor"
-        zh-hk: "律師"
-      bio:
-        en: "Keith is a practising solicitor specialising in litigation and commercial law. He also holds a degree in Public Policy and Politics, combining professional expertise in both law and public affairs. Keith provides guidance on legal compliance and governance, and is committed to putting his professional expertise to work for the wider community."
-        zh-hk: "蔡律師專長於訴訟與商業法。他亦擁有公共政策與政治社會學位，兼具法律與公共事務的專業背景。蔡律師主要就法律合規及機構管治提供意見，致力運用自身專業，回饋社會、服務大眾。"
-      photo: "images/team/keith-choi.png"
-      initials: "KC"
-    - name:
         en: "Dr. Ning FAN"
         zh-hk: "范寧醫生"
       title:
@@ -75,6 +64,17 @@ advisory:
         zh-hk: "冼先生是一名資深社工及社區發展實踐者，在推動社會創新上有豐富經驗。多年來，他帶領前線團隊開創多項富前瞻性的社區營造項目，並連結跨界夥伴，建立緊密的社區互助網絡。他深信，要將健康與關懷真正融入街坊的生活中，就必須打破傳統框架，重塑社區生態。"
       photo: "images/team/benjamin-sin.png"
       initials: "BS"
+    - name:
+        en: "Mr. Keith CHOI"
+        zh-hk: "蔡浩維律師"
+      title:
+        en: "Solicitor"
+        zh-hk: "律師"
+      bio:
+        en: "Keith is a practising solicitor specialising in litigation and commercial law. He also holds a degree in Public Policy and Politics, combining professional expertise in both law and public affairs. Keith provides guidance on legal compliance and governance, and is committed to putting his professional expertise to work for the wider community."
+        zh-hk: "蔡律師專長於訴訟與商業法。他亦擁有公共政策與政治社會學位，兼具法律與公共事務的專業背景。蔡律師主要就法律合規及機構管治提供意見，致力運用自身專業，回饋社會、服務大眾。"
+      photo: "images/team/keith-choi.png"
+      initials: "KC"
 
 professional:
   title:

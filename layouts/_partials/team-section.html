@@ -1,7 +1,5 @@
 {{- $lang := .Site.Language.Lang -}}
 {{- $team := .Site.Data.team -}}
-{{- $learnMore := i18n "learnMoreButton" | default (cond (eq $lang "zh-hk") "了解更多" "Learn More") -}}
-{{- $collapse := i18n "collapseButton" | default (cond (eq $lang "zh-hk") "收起" "Collapse") -}}
 
 <section class="team-section mt-10 md:mt-14" aria-label="{{ if eq $lang "zh-hk" }}團隊介紹{{ else }}Team{{ end }}">
   {{- range slice "founderBoard" "advisory" "professional" -}}
@@ -27,7 +25,7 @@
       </div>
 
       {{- with $section.members -}}
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 md:gap-10 max-w-4xl mx-auto">
+        <div class="flex flex-col gap-8 md:gap-10 max-w-4xl mx-auto">
           {{- range . -}}
             {{- $memberName := partial "team_member_name.html" (dict "name" .name "lang" $lang) -}}
             {{- $memberTitle := "" -}}
@@ -42,30 +40,24 @@
             {{- with .photo -}}
               {{- $photo = partial "team_photo_url.html" . -}}
             {{- end -}}
-            <div class="flex flex-col items-center text-center">
-              <div class="{{ $shadowClass }} w-24 h-24 rounded-full mx-auto mb-4 bg-gray-100 flex items-center justify-center overflow-hidden">
+            <article class="flex items-start gap-4 md:gap-6">
+              <div class="{{ $shadowClass }} shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-full bg-gray-100 flex items-center justify-center overflow-hidden mb-3 mr-3">
                 {{- if $photo -}}
                   <img src="{{ $photo }}" alt="{{ $memberName }}" class="w-full h-full object-cover">
                 {{- else -}}
                   <span class="text-gray-500 text-lg font-semibold tracking-wide">{{ .initials }}</span>
                 {{- end -}}
               </div>
-              <p class="mt-2 font-semibold text-gray-900 text-base md:text-lg leading-snug">{{ $memberName }}</p>
-              {{- with $memberTitle -}}
-                <p class="mt-1 text-xs md:text-sm text-gray-600 leading-relaxed max-w-xs">{{ . }}</p>
-              {{- end -}}
-              {{- with $memberBio -}}
-                <details class="mt-3 w-full max-w-sm text-left group">
-                  <summary class="cursor-pointer list-none text-center text-xs md:text-sm font-medium text-brand-green hover:underline select-none">
-                    <span class="group-open:hidden">{{ $learnMore }}</span>
-                    <span class="hidden group-open:inline">{{ $collapse }}</span>
-                  </summary>
-                  <p class="mt-2 text-sm text-gray-700 leading-relaxed">
-                    {{ . }}
-                  </p>
-                </details>
-              {{- end -}}
-            </div>
+              <div class="min-w-0 pt-0.5">
+                <p class="font-semibold text-gray-900 text-base md:text-lg leading-snug">{{ $memberName }}</p>
+                {{- with $memberTitle -}}
+                  <p class="mt-1 {{ if eq $lang "zh-hk" }}text-sm md:text-base{{ else }}text-xs md:text-sm{{ end }} text-gray-600 leading-relaxed">{{ . }}</p>
+                {{- end -}}
+                {{- with $memberBio -}}
+                  <p class="mt-3 {{ if eq $lang "zh-hk" }}text-base{{ else }}text-sm{{ end }} text-gray-700 leading-relaxed">{{ . }}</p>
+                {{- end -}}
+              </div>
+            </article>
           {{- end -}}
         </div>
       {{- end -}}
