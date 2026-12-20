@@ -1,5 +1,4 @@
 {{- $isZh := eq .Site.Language.Lang "zh-HK" -}}
-{{- $missionText := cond $isZh "text-lg md:text-xl" "text-base md:text-lg" -}}
 {{- $footerText := cond $isZh "text-base md:text-lg" "text-sm md:text-base" -}}
 {{- $footerHeading := cond $isZh "text-lg" "text-base" -}}
 {{- $footerAddress := cond $isZh "text-base md:text-lg" "text-sm md:text-base" -}}
@@ -7,10 +6,9 @@
 <footer class="bg-[rgb(237_218_192)] text-black py-8 md:py-12" role="contentinfo">
   <div class="container mx-auto px-4">
     <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6 items-start">
-      <!-- Brand header: mission + logo -->
+      <!-- Brand header: logo -->
       <div class="order-1 md:col-start-1">
         <h2 class="sr-only">{{ i18n "footerOrganization" }}</h2>
-        <p class="{{ $missionText }} font-bold text-black leading-tight mb-4">{{ i18n "footerMission" }}</p>
         <a href="{{ .Site.Home.RelPermalink }}" class="flex items-center no-underline">
           {{ $logo := resources.Get "css/HH_main_bi_color.png" }}
           <img src="{{ $logo.RelPermalink }}" alt="HealthHatch Logo" class="h-10 md:h-12 w-auto">

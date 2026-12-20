@@ -37,9 +37,6 @@ other = "標籤為 \"{{ .Title }}\" 的頁面如下"
 [pageTitle]
 other = "{{ .Name }} 頁"
 
-[footerMission]
-other = "由治及己，掌握健康"
-
 [footerOrganization]
 other = "社區健康協會有限公司"
 
