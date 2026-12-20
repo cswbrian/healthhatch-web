@@ -1,0 +1,151 @@
+groups:
+  - id: funders
+    title:
+      en: "Funded By"
+      zh-hk: "撥款資助"
+    items:
+      - name:
+          en: "SIE Fund"
+          zh-hk: "社創基金 SIE Fund"
+        url:
+          en: "https://www.sie.gov.hk/en/our-work/funded-ventures/detail_wellness_tie.html"
+          zh-hk: "https://www.sie.gov.hk/tc/our-work/funded-ventures/detail_wellness_tie.html"
+        logo: "images/partners/sie-fund.png"
+      - name:
+          en: "Oxfam Hong Kong"
+          zh-hk: "樂施會 Oxfam"
+        url:
+          en: "https://www.oxfam.org.hk/en/"
+          zh-hk: "https://www.oxfam.org.hk/tc"
+        logo: "images/partners/oxfam.png"
+
+  - id: venue
+    title:
+      en: "Venue Partner"
+      zh-hk: "場地夥伴"
+    items:
+      - name:
+          en: "Good Lab"
+          zh-hk: "好單位 Good Lab"
+        url:
+          en: "https://www.goodlab.hk/"
+          zh-hk: "https://www.goodlab.hk/zh-hk"
+        logo: "images/partners/good-lab.png"
+
+  - id: community
+    title:
+      en: "Community Partners"
+      zh-hk: "社區合作夥伴"
+    items:
+      - name:
+          en: "Caritas"
+          zh-hk: "明愛"
+        url:
+          en: "https://ycs.caritas.org.hk/"
+          zh-hk: "https://ycs.caritas.org.hk/"
+        logo: "images/partners/caritas.png"
+      - name:
+          en: "The Chinese University of Hong Kong (CUHK)"
+          zh-hk: "香港中文大學"
+        url:
+          en: "https://www.cuhk.edu.hk/english/index.html"
+          zh-hk: "https://www.cuhk.edu.hk/chinese/index.html"
+        logo: "images/partners/cuhk.png"
+      - name:
+          en: "Christian Family Service Centre (CFSC)"
+          zh-hk: "基督教家庭服務中心"
+        url:
+          en: "https://www.cfsc.org.hk/en"
+          zh-hk: "https://www.cfsc.org.hk/"
+        logo: "images/partners/cfsc.png"
+      - name:
+          en: "Concern For Grassroots' Livelihood Alliance"
+          zh-hk: "關注草根生活聯盟"
+        url:
+          en: "https://cglahk.org/"
+          zh-hk: "https://cglahk.org/"
+        logo: "images/partners/cgla.png"
+      - name:
+          en: "Evangelical Lutheran Church Social Service (ELCHK)"
+          zh-hk: "基督教信義會"
+        url:
+          en: "https://www.elchk.org.hk/en/"
+          zh-hk: "https://www.elchk.org.hk/"
+        logo: "images/partners/elchk.png"
+      - name:
+          en: "Good Lab"
+          zh-hk: "好單位 Good Lab"
+        url:
+          en: "https://www.goodlab.hk/"
+          zh-hk: "https://www.goodlab.hk/zh-hk"
+        logo: "images/partners/good-lab.png"
+      - name:
+          en: "Hong Kong Christian Service (HKCS)"
+          zh-hk: "香港基督教服務處"
+        url:
+          en: "https://www.hkcs.org/en/index"
+          zh-hk: "https://www.hkcs.org/index.php"
+        logo: "images/partners/hkcs.png"
+      - name:
+          en: "i2Cool"
+          zh-hk: "i2Cool"
+        url:
+          en: "https://i2cool.com/"
+          zh-hk: "https://www.i2cool.com.cn/"
+        logo: "images/partners/i2cool.png"
+      - name:
+          en: "Jockey Club Kwun Tong Community Hub"
+          zh-hk: "聚首壹塘"
+        url:
+          en: "https://ycs.caritas.org.hk/service/ktcomhub/"
+          zh-hk: "https://ycs.caritas.org.hk/service/ktcomhub/"
+        logo: "images/partners/ktcomhub.png"
+      - name:
+          en: "JC Homes"
+          zh-hk: "JC Homes"
+        url:
+          en: "https://jchomes.sphpc.cuhk.edu.hk/"
+          zh-hk: "https://jchomes.sphpc.cuhk.edu.hk/"
+        logo: "images/partners/jc-homes.png"
+      - name:
+          en: "Caritas Tsuen Wan Common Home"
+          zh-hk: "明愛荃灣廳堂"
+        url:
+          en: "https://ycs.caritas.org.hk/twcommonhome/"
+          zh-hk: "https://ycs.caritas.org.hk/twcommonhome/"
+        logo: "images/partners/twcommonhome.png"
+      - name:
+          en: "Prince Edward Community Living Room"
+          zh-hk: "太子社區客廳"
+        url:
+          en: "https://clr.lok-kwan.org.hk/menu/"
+          zh-hk: "https://clr.lok-kwan.org.hk/menu/"
+        logo: "images/partners/prince-edward-clr.png"
+      - name:
+          en: "Rugby For Good"
+          zh-hk: "Rugby For Good"
+        url:
+          en: "https://www.rugbyforgoodhk.org/"
+          zh-hk: "https://www.rugbyforgoodhk.org/zh"
+        logo: "images/partners/rugby-for-good.png"
+      - name:
+          en: "Sham Shui Po Community Living Room"
+          zh-hk: "深水埗社區客廳"
+        url:
+          en: "https://clr.loksintong.org/menu/"
+          zh-hk: "https://clr.loksintong.org/menu/"
+        logo: "images/partners/ssp-clr.png"
+      - name:
+          en: "Society for Community Organization (SoCO)"
+          zh-hk: "香港社區組織協會 SoCO"
+        url:
+          en: "https://soco.org.hk/en/"
+          zh-hk: "https://soco.org.hk/"
+        logo: "images/partners/soco.png"
+      - name:
+          en: "St. James' Settlement"
+          zh-hk: "聖雅各福群會 St. James'"
+        url:
+          en: "https://www.sjs.org.hk/en/front/front.php"
+          zh-hk: "https://www.sjs.org.hk/tc/front/front.php"
+        logo: "images/partners/st-james.png"

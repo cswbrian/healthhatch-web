@@ -1,6 +1,4 @@
 {{ define "main" }}
-  {{- $marker := "[[timeline]]" -}}
-  {{- $parts := split .RawContent $marker -}}
   <article class="py-16 bg-brand-cream">
     <div class="mt-16 container mx-auto px-4">
       <header class="mb-8">
@@ -16,15 +14,13 @@
       {{ end }}
 
       <div class="markdown-content">
-        {{- if eq (len $parts) 2 -}}
-          {{ (index $parts 0) | .RenderString }}
-          {{ partial "milestones-timeline.html" . }}
-          {{ (index $parts 1) | .RenderString }}
-          {{ partial "team-section.html" . }}
-        {{- else -}}
-          {{ .Content }}
-        {{- end -}}
+        {{ .Content }}
       </div>
+
+      {{ partial "team-section.html" . }}
+      {{ partial "four-pillars.html" . }}
+      {{ partial "milestones-timeline.html" . }}
+      {{ partial "partners-section.html" . }}
 
       {{ if .Params.tags }}
         <div class="mt-8 pt-8 border-t border-gray-200">

@@ -7,6 +7,9 @@ other = "Health Hatch is a multidisciplinary community health team. We walk alon
 [learnMoreButton]
 other = "Learn More"
 
+[collapseButton]
+other = "Collapse"
+
 [heroWhatsAppMessage]
 other = "Hello, I would like to learn more about Health Hatch's services."
 
@@ -59,7 +62,7 @@ other = "1303 Charm Centre, 700 Castle Peak Road, Kowloon, Hong Kong"
 other = "Follow Us"
 
 [footerCopyright]
-other = "Community Health Association Limited, Health Hatch"
+other = "Health Hatch. All rights reserved."
 
 [footerServiceDisclaimer]
 other = "Health Hatch's assessment, education and support services are health-promotion in nature and do not constitute medical diagnosis or treatment. Please consult a registered medical practitioner for medical needs."

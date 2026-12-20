@@ -1,4 +1,4 @@
-<header class="absolute top-0 left-0 w-screen h-[72px] z-50 bg-transparent" id="site-header">
+<header class="absolute top-0 left-0 w-full h-[72px] z-50 bg-transparent" id="site-header">
   <nav class="container mx-auto px-4 py-4" role="navigation">
     <div class="flex items-center justify-between">
       <!-- Logo -->
@@ -13,7 +13,7 @@
           <ul class="flex items-center space-x-6 list-none m-0 p-0">
             {{ range .Site.Menus.main }}
             <li>
-              <a class="text-gray-700 hover:text-brand-green no-underline transition-colors duration-200 px-3 py-2 rounded-md hover:bg-gray-50 {{ if eq .Identifier "updates" }}text-brand-orange{{ end }}" 
+              <a class="nav-link"
                  href="{{ .URL }}" 
                  title="{{ .Name }}">
                 {{ .Name }}
@@ -55,7 +55,7 @@
           {{ end }}
           <a 
             href="{{ $targetURL }}"
-            class="text-gray-700 hover:text-brand-green font-bold transition-colors duration-200 px-3 py-2 rounded-md hover:bg-gray-50"
+            class="nav-link font-bold"
             aria-label="Switch language"
           >
             {{ if eq $currentLang "en" }}中{{ else }}EN{{ end }}
@@ -63,59 +63,40 @@
         </div>
       </div>
       
-      <!-- Mobile Menu Button -->
-      <button class="md:hidden text-gray-700 z-50 relative px-2 py-2 rounded-md hover:bg-gray-50 transition-colors duration-200" id="mobile-menu-button" aria-label="Toggle menu">
-        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-        </svg>
+      <!-- Mobile Menu Toggle (hamburger ↔ close) -->
+      <button
+        class="md:hidden text-gray-700 z-50 relative px-2 py-2 nav-icon-btn"
+        id="mobile-menu-button"
+        type="button"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="nav-icon-btn__icons" aria-hidden="true">
+          <svg class="nav-icon-btn__menu w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+          <svg class="nav-icon-btn__close w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </span>
       </button>
     </div>
     
-    <!-- Mobile Menu Overlay -->
-    <div class="hidden md:hidden fixed inset-0 bg-lime-100 z-40 overflow-y-auto h-[100dvh]" id="mobile-menu" style="height: 100dvh;">
-      <div class="flex flex-col relative h-full" id="mobile-menu-content">
-        <!-- Header with Logo and Close Button -->
-        <div class="flex items-center justify-between px-4 py-4">
-          <!-- Logo -->
-          <a href="{{ .Site.Home.RelPermalink }}" class="flex items-center space-x-2 no-underline z-50" onclick="if (typeof closeMobileMenu === 'function') closeMobileMenu();">
-            {{ $logo := resources.Get "css/HH_main_bi_color.png" }}
-            {{ if $logo }}
-              <img src="{{ $logo.RelPermalink }}" alt="HealthHatch Logo" class="h-8 w-auto">
-            {{ else }}
-              <div class="flex items-center space-x-1">
-                <div class="w-10 h-10 bg-brand-green rounded flex items-center justify-center">
-                  <span class="text-white font-bold text-xl">H</span>
-                </div>
-                <div class="w-6 h-6 bg-brand-green rounded flex items-center justify-center">
-                  <span class="text-white font-bold text-xs">H</span>
-                </div>
-              </div>
-              <div class="flex flex-col">
-                <span class="text-brand-green font-bold text-lg leading-tight">健康籽</span>
-                <span class="text-gray-500 text-xs leading-tight">HEALTH HATCH</span>
-              </div>
-            {{ end }}
-          </a>
-          
-          <!-- Close Button -->
-          <button class="text-black z-50 px-2 py-2 rounded-md hover:bg-gray-200 transition-colors duration-200" id="mobile-menu-close" aria-label="Close menu">
-            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-            </svg>
-          </button>
-        </div>
-        
+    <!-- Mobile Menu Overlay (below fixed header bar) -->
+    <div class="mobile-menu hidden md:hidden fixed inset-x-0 top-[72px] bottom-0 bg-lime-100 z-40 overflow-y-auto" id="mobile-menu" aria-hidden="true">
+      <div class="flex flex-col relative min-h-full" id="mobile-menu-content">
         <!-- Navigation Items -->
-        <div class="flex-1 flex flex-col justify-between pr-4 pb-20">
+        <div class="container mx-auto px-4 flex flex-col flex-1 justify-between pb-20">
           <!-- Navigation Links (centered) -->
           <div class="flex-1 flex flex-col justify-center">
             {{ if .Site.Menus.main }}
               {{ $currentLang := .Site.Language.Lang }}
               {{ $translations := dict }}
               {{ if eq $currentLang "en" }}
-                {{ $translations = dict "home" "首頁" "about" "關於我們" "updates" "最新消息" }}
+                {{ $translations = dict "home" "首頁" "about" "關於我們" }}
               {{ else }}
-                {{ $translations = dict "home" "Home" "about" "About" "updates" "Updates" }}
+                {{ $translations = dict "home" "Home" "about" "About" }}
               {{ end }}
               
               <ul class="flex flex-col items-end space-y-6 list-none m-0 p-0">
@@ -126,13 +107,11 @@
                   {{ end }}
                   
                   <li class="text-right">
-                    <a class="no-underline block group px-4 py-3 rounded-md hover:bg-gray-200 transition-colors duration-200" 
+                    <a class="nav-link-mobile"
                        href="{{ .URL }}" 
                        title="{{ .Name }}"
                        onclick="if (typeof closeMobileMenu === 'function') closeMobileMenu();">
-                      <div class="text-gray-800 text-3xl md:text-4xl leading-tight mb-1 {{ if eq .Identifier "updates" }}text-brand-orange{{ end }}">
-                        {{ .Name }}
-                      </div>
+                      <span class="nav-link-mobile__text">{{ .Name }}</span>
                     </a>
                   </li>
                 {{ end }}
@@ -172,11 +151,11 @@
             {{ end }}
             <a 
               href="{{ $targetURL }}"
-              class="text-gray-800 text-2xl md:text-3xl no-underline block text-right px-4 py-3 rounded-md hover:bg-gray-200 transition-colors duration-200"
+              class="nav-link-mobile nav-link-mobile--compact text-right"
               aria-label="Switch language"
               onclick="if (typeof closeMobileMenu === 'function') closeMobileMenu();"
             >
-              {{ if eq $currentLang "en" }}中{{ else }}EN{{ end }}
+              <span class="nav-link-mobile__text">{{ if eq $currentLang "en" }}中{{ else }}EN{{ end }}</span>
             </a>
           </div>
         </div>
@@ -195,73 +174,97 @@
 </header>
 
 <script>
-  // Mobile menu toggle with overlay
-  // Make closeMenu globally accessible for inline onclick handlers
-  window.closeMobileMenu = function() {
-    const menu = document.getElementById('mobile-menu');
-    const button = document.getElementById('mobile-menu-button');
-    if (menu) {
-      menu.classList.add('hidden');
+  (function() {
+    const MENU_TRANSITION_MS = 300;
+
+    function getMenuEls() {
+      return {
+        menu: document.getElementById('mobile-menu'),
+        button: document.getElementById('mobile-menu-button'),
+        header: document.getElementById('site-header'),
+      };
     }
-    if (button) {
-      button.classList.remove('hidden'); // Show hamburger button
+
+    function isMenuOpen(menu) {
+      return menu && menu.classList.contains('is-open');
     }
-    document.body.style.overflow = ''; // Restore body scroll
-  };
-  
-  document.addEventListener('DOMContentLoaded', function() {
-    const button = document.getElementById('mobile-menu-button');
-    const closeButton = document.getElementById('mobile-menu-close');
-    const menu = document.getElementById('mobile-menu');
-    const header = document.getElementById('site-header');
-    
-    function openMenu() {
-      if (menu) {
+
+    function setMenuState(open) {
+      const { menu, button, header } = getMenuEls();
+      if (!menu) return;
+
+      if (open) {
         menu.classList.remove('hidden');
+        menu.setAttribute('aria-hidden', 'false');
+        requestAnimationFrame(function() {
+          requestAnimationFrame(function() {
+            menu.classList.add('is-open');
+          });
+        });
         if (button) {
-          button.classList.add('hidden'); // Hide hamburger button
+          button.setAttribute('aria-expanded', 'true');
+          button.setAttribute('aria-label', 'Close menu');
         }
-        document.body.style.overflow = 'hidden'; // Prevent body scroll when menu is open
+        if (header) {
+          header.classList.add('menu-open');
+        }
+        document.body.classList.add('overflow-hidden');
+        return;
       }
+
+      menu.classList.remove('is-open');
+      menu.setAttribute('aria-hidden', 'true');
+      if (button) {
+        button.setAttribute('aria-expanded', 'false');
+        button.setAttribute('aria-label', 'Toggle menu');
+      }
+      if (header) {
+        header.classList.remove('menu-open');
+      }
+      document.body.classList.remove('overflow-hidden');
+
+      function finishClose(e) {
+        if (e && (e.target !== menu || e.propertyName !== 'opacity')) return;
+        menu.removeEventListener('transitionend', finishClose);
+        if (!menu.classList.contains('is-open')) {
+          menu.classList.add('hidden');
+        }
+      }
+
+      menu.addEventListener('transitionend', finishClose);
+      setTimeout(finishClose, MENU_TRANSITION_MS + 50);
     }
-    
-    function closeMenu() {
+
+    window.closeMobileMenu = function() {
+      const { menu } = getMenuEls();
+      if (isMenuOpen(menu)) {
+        setMenuState(false);
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const { menu, button } = getMenuEls();
+
+      if (button && menu) {
+        button.addEventListener('click', function() {
+          setMenuState(!isMenuOpen(menu));
+        });
+      }
+
       if (menu) {
-        menu.classList.add('hidden');
-        if (button) {
-          button.classList.remove('hidden'); // Show hamburger button
-        }
-        document.body.style.overflow = ''; // Restore body scroll
+        menu.addEventListener('click', function(e) {
+          if (e.target === menu) {
+            setMenuState(false);
+          }
+        });
       }
-    }
-    
-    // Open menu
-    if (button && menu) {
-      button.addEventListener('click', openMenu);
-    }
-    
-    // Close menu
-    if (closeButton && menu) {
-      closeButton.addEventListener('click', closeMenu);
-    }
-    
-    // Close menu when clicking on the overlay background (not on content)
-    if (menu) {
-      const menuContent = document.getElementById('mobile-menu-content');
-      menu.addEventListener('click', function(e) {
-        // Only close if clicking directly on the overlay, not on the content
-        if (e.target === menu) {
-          closeMenu();
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && isMenuOpen(menu)) {
+          setMenuState(false);
         }
       });
-    }
-    
-    // Close menu on escape key
-    document.addEventListener('keydown', function(e) {
-      if (e.key === 'Escape' && menu && !menu.classList.contains('hidden')) {
-        closeMenu();
-      }
     });
-  });
+  })();
 </script>
 

@@ -53,7 +53,7 @@ other = "香港九龍青山道700號時運中心1303"
 other = "關注我們"
 
 [footerCopyright]
-other = "社區健康協會有限公司 健康籽 版權所有"
+other = "健康籽 版權所有"
 
 [footerServiceDisclaimer]
 other = "健康籽提供的健康評估、教育及支援服務屬健康促進性質，並不構成醫療診斷或治療；如有醫療需要，請諮詢註冊醫生。"
@@ -99,6 +99,9 @@ other = "我們的工作以學術研究為基，透過與街坊同行的實踐�
 
 [learnMoreButton]
 other = "了解更多"
+
+[collapseButton]
+other = "收起"
 
 [heroWhatsAppMessage]
 other = "你好，我想了解健康籽的服務"

@@ -12,8 +12,6 @@ We see not only illness, but every life that deserves care. To extend this exper
 
 Today, whether you are a neighbour seeking a health breakthrough or a corporate partner looking to enhance employee wellbeing, Health Hatch is glad to offer comprehensive health support from physical to mental health. We pledge that revenue from every business partnership will fuel our continued support for disadvantaged communities, working together towards a vision of health for all.
 
-[[timeline]]
-
 ## Our Team
 
 Health Hatch brings together registered nurses, registered dietitians, registered social workers and rigorously trained community health workers to form a multidisciplinary community health team. We break down single-discipline boundaries, integrating nursing care, nutritional science and psychosocial support to provide evidence-based, whole-person health support for corporate employees and neighbours alike.

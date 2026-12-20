@@ -1,22 +1,30 @@
 founderBoard:
   title:
-    en: "Board"
+    en: "Board of Directors"
     zh-hk: "董事會"
   members:
     - name:
         en: "Dr. Kay LAM"
-        zh-hk: "Dr. Kay LAM"
-      role:
-        en: "Board"
-        zh-hk: "董事"
+        zh-hk: "林緻茵博士"
+      title:
+        en: "Honorary Lecturer, HKU; Convenor, Family Council; Member, Solicitors Disciplinary Tribunal"
+        zh-hk: "香港大學名譽講師；家庭議會家庭支援小組委員會召集人；律師紀律審裁組成員"
+      bio:
+        en: "Kay is a policy and research expert with extensive leadership experience across government, academia, and the public sector. She has served as a Senior Research Fellow at the Hong Kong Policy Research Institute and the Culture, Sports and Tourism Bureau of the HKSAR Government. Currently, she serves as Convenor of the Family Support Sub-committee of the Family Council and is a member of the Solicitors Disciplinary Tribunal. Kay provides strategic guidance on social innovation, research direction, and impact evaluation."
+        zh-hk: "林博士是一位政策及研究專家，擁有跨政府、學術界與公共政策領域的領導經驗。她曾任香港政策研究所及香港特區政府文化體育及旅遊局高級研究員；現任家庭議會家庭支援小組委員會召集人，並為律師紀律審裁組成員。她主要就社會創新、研究方向及成效評估提供策略指導。"
       photo: "images/team/kay-lam.png"
+      initials: "KL"
     - name:
         en: "Ms. Karina LAU"
-        zh-hk: "Ms. Karina LAU"
-      role:
-        en: "Board"
-        zh-hk: "董事"
+        zh-hk: "劉祉沁小姐"
+      title:
+        en: "Professional Accountant"
+        zh-hk: "會計師"
+      bio:
+        en: "Karina is a professional accountant in business with solid experience in audit, financial planning, and governance. She currently works in financial planning and analysis within a multinational environment, supporting strategic decision-making and sustainable operations. Karina also holds a Master's degree in Psychology, bringing a deep understanding of people and community needs."
+        zh-hk: "劉小姐是一位專業會計師，於審計、財務策劃及機構管治等領域擁有豐富經驗。她現任職於跨國企業，專責財務策劃與分析，為企業的策略決策與可持續營運提供支援。除財務專業外，她亦擁有心理學碩士學位，使她對人與社區的需要有著更深的理解與洞察。"
       photo: "images/team/karina-lau.png"
+      initials: "KL"
 
 advisory:
   title:
@@ -25,16 +33,48 @@ advisory:
   members:
     - name:
         en: "Prof. Howard LING, MH"
-        zh-hk: "Prof. Howard LING, MH"
+        zh-hk: "凌浩雲教授 (榮譽勳章)"
+      title:
+        en: "Professor of Practice, HKBU; Chief Consultant, Impact Incubator"
+        zh-hk: "香港浸會大學實務教授；創匯點首席顧問"
+      bio:
+        en: "Prof. Ling has been a pioneer of social entrepreneurship in Hong Kong since 2004. He is the Professor of Practice at HKBU and Chief Consultant of the Impact Incubator. Having advised over 100 social enterprises, he has helped raise more than HK$300 million for the sector. In 2017, he was awarded the Medal of Honour (MH) and the Hong Kong Humanity Award. His lifelong mission is to \"discover the advantages of the disadvantaged\" — seeing strength where others see deficit."
+        zh-hk: "凌教授是香港社會創業先行者，自 2004 年起投入社企工作。他現為香港浸會大學實務教授及創匯點首席顧問。凌教授曾為逾百間社會企業提供顧問服務，並協助業界籌得超過三億港元。他於 2017 年獲頒榮譽勳章及香港人道年獎，並秉持着「發掘弱勢群體之優勢」的信念，深信於匱乏中看見力量。"
       photo: "images/team/howard-ling.png"
+      initials: "HL"
     - name:
         en: "Mr. Keith CHOI"
-        zh-hk: "Mr. Keith CHOI"
+        zh-hk: "蔡浩維律師"
+      title:
+        en: "Solicitor"
+        zh-hk: "律師"
+      bio:
+        en: "Keith is a practising solicitor specialising in litigation and commercial law. He also holds a degree in Public Policy and Politics, combining professional expertise in both law and public affairs. Keith provides guidance on legal compliance and governance, and is committed to putting his professional expertise to work for the wider community."
+        zh-hk: "蔡律師專長於訴訟與商業法。他亦擁有公共政策與政治社會學位，兼具法律與公共事務的專業背景。蔡律師主要就法律合規及機構管治提供意見，致力運用自身專業，回饋社會、服務大眾。"
       photo: "images/team/keith-choi.png"
+      initials: "KC"
     - name:
         en: "Dr. Ning FAN"
-        zh-hk: "Dr. Ning FAN"
+        zh-hk: "范寧醫生"
+      title:
+        en: "Surgeon; Founder, Health In Action; Chairman, Forget Thee Not"
+        zh-hk: "外科醫生；醫護行者創辦人；毋忘愛主席"
+      bio:
+        en: "Dr. Fan is a surgeon who brings extensive experience in primary care and serving underserved communities. He is an Associate Consultant in Surgery and an Honorary Clinical Assistant Professor at CUHK. As the former President of Médecins Sans Frontières (Hong Kong), he provided frontline aid in conflict and disaster zones, including Gaza, Libya and Sichuan, and was honored with the Hong Kong Humanity Award. As the founder of Health In Action, Dr. Fan believes that care should reach those left behind by the system."
+        zh-hk: "范醫生是一名外科醫生，於基層醫療及弱勢社群服務領域累積了豐富經驗。他現任外科副顧問醫生及香港中文大學榮譽臨床助理教授。身為無國界醫生（香港）前主席，他曾深入加沙、利比亞及四川等戰亂與災區提供前線人道救援，並獲頒香港人道年獎。作為醫護行者創辦人，范醫生堅信，醫療關懷應觸及被制度遺漏的人。"
       photo: "images/team/fan-ning.png"
+      initials: "NF"
+    - name:
+        en: "Mr. Benjamin SIN"
+        zh-hk: "冼昭行先生"
+      title:
+        en: "Experienced Social Worker"
+        zh-hk: "資深社工"
+      bio:
+        en: "Mr. Sin is an experienced social worker with extensive experience in driving social innovation. Over the years, he has led frontline teams to pioneer numerous forward-looking placemaking initiatives, engaging cross-sector partners to build a strong community support network. He believes that to truly bring health and care into everyday life, we must break conventional boundaries and reshape the community ecosystem."
+        zh-hk: "冼先生是一名資深社工及社區發展實踐者，在推動社會創新上有豐富經驗。多年來，他帶領前線團隊開創多項富前瞻性的社區營造項目，並連結跨界夥伴，建立緊密的社區互助網絡。他深信，要將健康與關懷真正融入街坊的生活中，就必須打破傳統框架，重塑社區生態。"
+      photo: "images/team/benjamin-sin.png"
+      initials: "BS"
 
 professional:
   title:
@@ -45,14 +85,14 @@ professional:
       title:
         en: "Registered Nurses"
         zh-hk: "註冊護士"
-    - id: social_workers
-      title:
-        en: "Registered Social Workers"
-        zh-hk: "註冊社工"
     - id: dietitians
       title:
         en: "Registered Dietitians"
         zh-hk: "註冊營養師"
+    - id: social_workers
+      title:
+        en: "Registered Social Workers"
+        zh-hk: "註冊社工"
     - id: community_workers
       title:
         en: "Community Health Workers"
@@ -65,3 +105,4 @@ professional:
       en: "Project Coordinator"
       zh-hk: "項目統籌"
     photo: "images/team/niko-guo.png"
+    initials: "NG"

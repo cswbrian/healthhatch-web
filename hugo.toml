@@ -24,11 +24,6 @@ defaultContentLanguageInSubdir = false
     name = 'Home'
     url = '/'
     weight = 1
-  [[menu.main]]
-    identifier = 'updates'
-    name = 'Updates'
-    url = '/updates/'
-    weight = 2
 
 [[languages.zh-HK.menu.main]]
   identifier = 'home'
@@ -40,11 +35,6 @@ defaultContentLanguageInSubdir = false
   name = '關於我們'
   url = '/zh-hk/pages/about/'
   weight = 2
-[[languages.zh-HK.menu.main]]
-  identifier = 'updates'
-  name = '最新消息'
-  url = '/zh-hk/updates/'
-  weight = 3
 
 [[languages.en.menu.main]]
   identifier = 'home'
@@ -56,11 +46,6 @@ defaultContentLanguageInSubdir = false
   name = 'About'
   url = '/pages/about/'
   weight = 2
-[[languages.en.menu.main]]
-  identifier = 'updates'
-  name = 'Updates'
-  url = '/updates/'
-  weight = 3
 
 [params]
   # Site Information
